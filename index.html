@@ -67,6 +67,10 @@
     .hero { padding: 3rem 0 0.5rem; }
     .hero h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; }
     .hero h1 small { font-size: 1.1rem; font-weight: 500; color: var(--muted); margin-left: 0.4rem; }
+    .hero-wrap { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; }
+    .hero-text { flex: 1; min-width: 0; }
+    .photo { width: 132px; height: 192px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); flex-shrink: 0; }
+    .note { margin-top: 0.8rem; padding-top: 0.7rem; border-top: 1px solid var(--line); color: var(--sub); font-size: 0.88rem; font-style: italic; }
     .hero .title { margin-top: 0.3rem; color: var(--accent); font-weight: 600; }
     .hero ul { margin-top: 0.8rem; }
     .links { margin-top: 0.9rem; display: flex; gap: 1.2rem; flex-wrap: wrap; font-size: 0.9rem; }
@@ -130,6 +134,8 @@
       .top nav { display: none; }
       .hero { padding-top: 2.5rem; }
       .hero h1 { font-size: 1.6rem; }
+      .photo { width: 88px; height: 128px; }
+      .hero-wrap { gap: 1rem; }
       .row { grid-template-columns: 1fr; gap: 0.15rem; }
       .app { flex-direction: column; gap: 0.2rem; }
       .pat { grid-template-columns: 1fr; }
@@ -155,17 +161,22 @@
 
   <!-- Hero -->
   <section class="hero" id="about">
-    <h1>Jaegeun Yoon<small>윤재근</small></h1>
-    <p class="title">Principal Mechanical Systems Engineer · Medical Robotics</p>
-    <ul class="dash">
-      <li>Surgical &amp; vascular intervention robotics</li>
-      <li>High-precision actuation mechanisms</li>
-      <li>Medical diagnostic platforms</li>
-      <li>Full lifecycle: concept → regulatory approval → mass production</li>
-    </ul>
-    <div class="links">
-      <a href="mailto:jackyengineer@gmail.com">jackyengineer@gmail.com</a>
-      <a href="https://github.com/jaegeunyoon" target="_blank" rel="noopener">GitHub ↗</a>
+    <div class="hero-wrap">
+      <div class="hero-text">
+        <h1>Jaegeun Yoon<small>윤재근</small></h1>
+        <p class="title">Principal Mechanical Systems Engineer · Medical Robotics</p>
+        <ul class="dash">
+          <li>Surgical &amp; vascular intervention robotics</li>
+          <li>High-precision actuation mechanisms</li>
+          <li>Medical diagnostic platforms</li>
+          <li>Full lifecycle: concept → regulatory approval → mass production</li>
+        </ul>
+        <div class="links">
+          <a href="mailto:jackyengineer@gmail.com">jackyengineer@gmail.com</a>
+          <a href="https://github.com/jaegeunyoon" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <img class="photo" src="250210___profile.png" alt="Jaegeun Yoon" width="132" height="192" />
     </div>
   </section>
 
@@ -257,13 +268,13 @@
         <h3>Medical Robotics &amp; Devices</h3>
       </div>
       <ul class="dash">
-        <li>Cardiovascular intervention robot (<strong>MX-03</strong>) — development &amp; mass production lead</li>
-        <li>Multi-axis drive with <strong>21 compact motors</strong> for guidewire, balloon/stent, guiding catheter</li>
+        <li>Cardiovascular intervention robot (MX-03) — development &amp; mass production lead</li>
+        <li>Multi-axis drive with 21 compact motors for guidewire, balloon/stent, guiding catheter</li>
         <li>3-DOF slave robot &amp; 9-DOF manipulator</li>
-        <li>Laparoscopic robot master console (3 generations) &amp; <strong>7-DOF master arm</strong></li>
+        <li>Laparoscopic robot master console (3 generations) &amp; 7-DOF master arm</li>
         <li>Constant-force spring gravity compensation — 2× commercial service life</li>
         <li>Anti-slip wire drive &amp; infinite-rotation master gripper</li>
-        <li>Articulated surgical instruments &amp; <strong>Revo-sim</strong> training simulator</li>
+        <li>Articulated surgical instruments &amp; Revo-sim training simulator</li>
         <li>IVD analyzers, ultrasound therapy device &amp; dental imaging system</li>
         <li>IEC 60601-1 testing, GMP documentation (DHF/DMR), mass production transfer</li>
       </ul>
@@ -278,6 +289,7 @@
         <li>Military starter motors &amp; generators</li>
       </ul>
     </div>
+    <p class="note">For a detailed career history, please contact me.</p>
   </section>
 
   <!-- Software -->
