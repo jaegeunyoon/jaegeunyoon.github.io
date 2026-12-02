@@ -106,6 +106,8 @@
     .job-role { color: var(--accent); font-size: 0.88rem; font-weight: 500; }
     .group { margin-top: 0.5rem; }
     .org { color: var(--muted); font-size: 0.82rem; }
+    .ver { margin-left: 0.4rem; font: 500 0.72rem var(--mono); color: var(--accent); background: var(--chip); border-radius: 4px; padding: 0.05rem 0.4rem; vertical-align: middle; }
+    .ver:empty { display: none; }
     .app .soon { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
     .group-t { font-size: 0.88rem; font-weight: 600; margin-bottom: 0.2rem; }
 
@@ -252,77 +254,28 @@
 
     <div class="job">
       <div class="job-head">
-        <h3>Cardiovascular Intervention Robotics</h3>
-        <div class="org">LN Robotics · Nexturn Bioscience</div>
+        <h3>Medical Robotics &amp; Devices</h3>
       </div>
       <ul class="dash">
-        <li><strong>MX-03</strong> intervention robot — mechanical development &amp; mass production scale-up lead</li>
-        <li>Multi-axis precision drive with <strong>21 compact motors</strong> for guidewire, balloon/stent, and guiding catheter</li>
-        <li><strong>3-DOF slave robot</strong>, <strong>9-DOF manipulator</strong> — design &amp; integration</li>
-        <li>First two mass-production units delivered to Asan Medical Center and Severance Hospital</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Surgical Robot Master Console &amp; Haptic Mechanisms</h3>
-        <div class="org">Meerecompany</div>
-      </div>
-      <ul class="dash">
-        <li>Three generations of laparoscopic robot master consoles — drive mechanism, ergonomic enclosure</li>
-        <li><strong>7-DOF master arm</strong> — motor torque optimization for inertia reduction</li>
-        <li>0.8 kg constant-force spring gravity compensation (with AMETEK Hunter Spring, US) — 2× the service life of commercial springs</li>
-        <li>Anti-slip wire drive</li>
-        <li>Infinite-rotation master gripper — slip ring + rotation-center-preserving power transfer</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Surgical Instruments, Simulator &amp; Single-Port System</h3>
-        <div class="org">Meerecompany</div>
-      </div>
-      <ul class="dash">
-        <li>Articulated drive for curved &amp; handheld instruments</li>
-        <li>Insulation tip cover for energy device end-effectors</li>
-        <li><strong>Revo-sim</strong> training simulator — co-developed with Surgical Science (Sweden)</li>
-        <li>Prototype tower unit for single-port surgical robot</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Diagnostic &amp; Therapeutic Medical Devices</h3>
-        <div class="org">Osang Healthcare · Vatech</div>
-      </div>
-      <ul class="dash">
-        <li>Next-gen automated biochemistry analyzer — mechanical architecture lead</li>
-        <li>Precision mechanisms for molecular diagnostic (genetic analysis) instruments</li>
-        <li>Mechanical design of ultrasound therapy device for joints</li>
-        <li>Dental imaging system (<strong>PaX-400</strong>) — mechanical development</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Regulatory Compliance &amp; Mass Production</h3>
-        <div class="org">LN Robotics · Nexturn Bioscience · Meerecompany</div>
-      </div>
-      <ul class="dash">
-        <li>IEC 60601-1 safety testing management for surgical &amp; intervention robots</li>
-        <li>GMP technical documentation (DHF/DMR)</li>
-        <li>Design → pilot → mass production transfer and follow-through</li>
+        <li>Cardiovascular intervention robot (<strong>MX-03</strong>) — development &amp; mass production lead</li>
+        <li>Multi-axis drive with <strong>21 compact motors</strong> for guidewire, balloon/stent, guiding catheter</li>
+        <li>3-DOF slave robot &amp; 9-DOF manipulator</li>
+        <li>Laparoscopic robot master console (3 generations) &amp; <strong>7-DOF master arm</strong></li>
+        <li>Constant-force spring gravity compensation — 2× commercial service life</li>
+        <li>Anti-slip wire drive &amp; infinite-rotation master gripper</li>
+        <li>Articulated surgical instruments &amp; <strong>Revo-sim</strong> training simulator</li>
+        <li>IVD analyzers, ultrasound therapy device &amp; dental imaging system</li>
+        <li>IEC 60601-1 testing, GMP documentation (DHF/DMR), mass production transfer</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-head">
         <h3>Industrial &amp; Defense Products</h3>
-        <div class="org">Mechanical Design Consulting · Dongjin Electric</div>
       </div>
       <ul class="dash">
-        <li>Full-cycle mechanical design &amp; mass production support for industrial products</li>
-        <li>Development &amp; mass production of military starter motors and generators</li>
+        <li>Industrial product design &amp; mass production support</li>
+        <li>Military starter motors &amp; generators</li>
       </ul>
     </div>
   </section>
@@ -330,23 +283,23 @@
   <!-- Software -->
   <section id="software">
     <h2>Software &amp; Dev</h2>
-    <div class="app">
+    <div class="app" data-repo="jaegeunyoon/JKeXper-Solidworks-Addin-Release">
       <div>
-        <h3>JKeXper SolidWorks Add-in Tool</h3>
+        <h3>JKeXper SolidWorks Add-in Tool <span class="ver"></span></h3>
         <p>SOLIDWORKS 2025 add-in for batch export of drawings and models</p>
       </div>
       <a href="https://github.com/jaegeunyoon/JKeXper-Solidworks-Addin-Release/releases" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
-    <div class="app">
+    <div class="app" data-repo="jaegeunyoon/jkexper-viewer">
       <div>
-        <h3>JKeXper Viewer</h3>
+        <h3>JKeXper Viewer <span class="ver"></span></h3>
         <p>Free 3D CAD viewer</p>
       </div>
       <a href="https://github.com/jaegeunyoon/jkexper-viewer/releases" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
-    <div class="app">
+    <div class="app" data-repo="jaegeunyoon/jkexper-unit-converter">
       <div>
-        <h3>JKeXper Unit Converter</h3>
+        <h3>JKeXper Unit Converter <span class="ver"></span></h3>
         <p>Engineering unit converter — mechanical, fluid, thermal</p>
       </div>
       <a href="https://github.com/jaegeunyoon/jkexper-unit-converter/releases" target="_blank" rel="noopener">GitHub ↗</a>
@@ -415,6 +368,15 @@
   © <span id="year"></span> Jaegeun Yoon (윤재근) · GitHub Pages
 </footer>
 
-<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  // Latest release tag from GitHub (auto-updates on each new release)
+  document.querySelectorAll(".app[data-repo]").forEach(function (el) {
+    fetch("https://api.github.com/repos/" + el.dataset.repo + "/releases/latest")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.tag_name) el.querySelector(".ver").textContent = d.tag_name; })
+      .catch(function () {});
+  });
+</script>
 </body>
 </html>
