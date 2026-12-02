@@ -105,6 +105,8 @@
     .job-head { margin-bottom: 0.3rem; }
     .job-role { color: var(--accent); font-size: 0.88rem; font-weight: 500; }
     .group { margin-top: 0.5rem; }
+    .org { color: var(--muted); font-size: 0.82rem; }
+    .app .soon { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
     .group-t { font-size: 0.88rem; font-weight: 600; margin-bottom: 0.2rem; }
 
     /* Software */
@@ -162,17 +164,12 @@
     <div class="links">
       <a href="mailto:jackyengineer@gmail.com">jackyengineer@gmail.com</a>
       <a href="https://github.com/jaegeunyoon" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://jackyengineer.tistory.com" target="_blank" rel="noopener">Blog ↗</a>
     </div>
   </section>
 
   <!-- Profile -->
   <section id="profile">
     <h2>Profile</h2>
-    <div class="row">
-      <div class="k">Born · MBTI</div>
-      <div class="v">1979.11.01 · INTJ</div>
-    </div>
     <div class="row">
       <div class="k">Email</div>
       <div class="v"><a href="mailto:jackyengineer@gmail.com">jackyengineer@gmail.com</a></div>
@@ -181,25 +178,12 @@
       <div class="k">Education</div>
       <div class="v">
         M.S. candidate, Mechanical &amp; IT Convergence Engineering
-        
         <span class="s">B.S., Mechanical Design Engineering</span>
-        
       </div>
     </div>
     <div class="row">
-      <div class="k">Photography</div>
-      <div class="v">
-        Nikon D80 → D300 → D800 → Z7
-        <span class="s">Nikkor 35.8 · 24-70 F2.8 · 80-20 F2.8 · 70-200VR (Z mount)</span>
-      </div>
-    </div>
-    <div class="row">
-      <div class="k">Trekking</div>
-      <div class="v"><a href="https://www.ramblr.com/web/mymap/trip/304780" target="_blank" rel="noopener">Ramblr Trail Log ↗</a></div>
-    </div>
-    <div class="row">
-      <div class="k">Blog</div>
-      <div class="v"><a href="https://jackyengineer.tistory.com" target="_blank" rel="noopener">jackyengineer.tistory.com ↗</a></div>
+      <div class="k">Favorite</div>
+      <div class="v">Photography &amp; Trekking</div>
     </div>
   </section>
 
@@ -268,76 +252,77 @@
 
     <div class="job">
       <div class="job-head">
-        <h3>LN Robotics Co., Ltd.</h3>
-        <div class="job-role">Cardiovascular Intervention Robot — Development &amp; Mass Production Lead</div>
+        <h3>Cardiovascular Intervention Robotics</h3>
+        <div class="org">LN Robotics · Nexturn Bioscience</div>
       </div>
       <ul class="dash">
-        <li><strong>MX-03</strong> mechanical development &amp; mass production scale-up lead</li>
+        <li><strong>MX-03</strong> intervention robot — mechanical development &amp; mass production scale-up lead</li>
         <li>Multi-axis precision drive with <strong>21 compact motors</strong> for guidewire, balloon/stent, and guiding catheter</li>
-        <li>IEC 60601-1 safety testing management</li>
+        <li><strong>3-DOF slave robot</strong>, <strong>9-DOF manipulator</strong> — design &amp; integration</li>
         <li>First two mass-production units delivered to Asan Medical Center and Severance Hospital</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-head">
-        <h3>Osang Healthcare Co., Ltd.</h3>
-        <div class="job-role">IVD &amp; Therapeutic Device — Mechanical Lead</div>
+        <h3>Surgical Robot Master Console &amp; Haptic Mechanisms</h3>
+        <div class="org">Meerecompany</div>
+      </div>
+      <ul class="dash">
+        <li>Three generations of laparoscopic robot master consoles — drive mechanism, ergonomic enclosure</li>
+        <li><strong>7-DOF master arm</strong> — motor torque optimization for inertia reduction</li>
+        <li>0.8 kg constant-force spring gravity compensation (with AMETEK Hunter Spring, US) — 2× the service life of commercial springs</li>
+        <li>Anti-slip wire drive</li>
+        <li>Infinite-rotation master gripper — slip ring + rotation-center-preserving power transfer</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Surgical Instruments, Simulator &amp; Single-Port System</h3>
+        <div class="org">Meerecompany</div>
+      </div>
+      <ul class="dash">
+        <li>Articulated drive for curved &amp; handheld instruments</li>
+        <li>Insulation tip cover for energy device end-effectors</li>
+        <li><strong>Revo-sim</strong> training simulator — co-developed with Surgical Science (Sweden)</li>
+        <li>Prototype tower unit for single-port surgical robot</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Diagnostic &amp; Therapeutic Medical Devices</h3>
+        <div class="org">Osang Healthcare · Vatech</div>
       </div>
       <ul class="dash">
         <li>Next-gen automated biochemistry analyzer — mechanical architecture lead</li>
         <li>Precision mechanisms for molecular diagnostic (genetic analysis) instruments</li>
         <li>Mechanical design of ultrasound therapy device for joints</li>
+        <li>Dental imaging system (<strong>PaX-400</strong>) — mechanical development</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-head">
-        <h3>Nexturn Bioscience Co., Ltd. — Medical Division</h3>
-        <div class="job-role">Cardiovascular Intervention Robot — Slave Robot Mechanical Lead</div>
+        <h3>Regulatory Compliance &amp; Mass Production</h3>
+        <div class="org">LN Robotics · Nexturn Bioscience · Meerecompany</div>
       </div>
       <ul class="dash">
-        <li>Robotic intervention platform — mechanical development lead</li>
-        <li><strong>3-DOF slave robot</strong>, <strong>9-DOF manipulator</strong> — design &amp; integration</li>
-        <li>IEC 60601 safety testing management</li>
+        <li>IEC 60601-1 safety testing management for surgical &amp; intervention robots</li>
+        <li>GMP technical documentation (DHF/DMR)</li>
+        <li>Design → pilot → mass production transfer and follow-through</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-head">
-        <h3>Meerecompany Inc. — Surgical Robot Division</h3>
-        <div class="job-role">Laparoscopic Surgical Robot — Master Console &amp; Control Arm Mechanical Lead</div>
-      </div>
-      <div class="group">
-        <div class="group-t">Master Console &amp; 7-DOF Master Arm</div>
-        <ul class="dash">
-          <li>Three generations of master consoles — drive mechanism, ergonomic enclosure</li>
-          <li>Motor torque optimization for inertia reduction</li>
-          <li>0.8 kg constant-force spring gravity compensation (with AMETEK Hunter Spring, US) — 2× the service life of commercial springs</li>
-          <li>Anti-slip wire drive</li>
-          <li>Infinite-rotation master gripper — slip ring + rotation-center-preserving power transfer</li>
-          <li>GMP documentation (DHF/DMR), IEC 60601 testing, mass production support</li>
-        </ul>
-      </div>
-      <div class="group">
-        <div class="group-t">Instruments, Simulator &amp; Single-Port</div>
-        <ul class="dash">
-          <li>Articulated drive for curved &amp; handheld instruments</li>
-          <li>Insulation tip cover for energy device end-effectors</li>
-          <li><strong>Revo-sim</strong> training simulator — co-developed with Surgical Science (Sweden)</li>
-          <li>Prototype tower unit for single-port surgical robot</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <h3>Earlier Experience</h3>
+        <h3>Industrial &amp; Defense Products</h3>
+        <div class="org">Mechanical Design Consulting · Dongjin Electric</div>
       </div>
       <ul class="dash">
-        <li><strong>Vatech Co., Ltd.</strong> — dental imaging system (PaX-400) mechanical development</li>
-        <li><strong>Mechanical design consulting</strong> — full-cycle design &amp; mass production, industrial products</li>
-        <li><strong>Dongjin Electric Co., Ltd.</strong> — development &amp; mass production of military starter motors and generators</li>
+        <li>Full-cycle mechanical design &amp; mass production support for industrial products</li>
+        <li>Development &amp; mass production of military starter motors and generators</li>
       </ul>
     </div>
   </section>
@@ -347,38 +332,45 @@
     <h2>Software &amp; Dev</h2>
     <div class="app">
       <div>
-        <h3>JKeXper Viewer</h3>
-        <p>Free browser-based 3D CAD viewer</p>
+        <h3>JKeXper SolidWorks Add-in Tool</h3>
+        <p>SOLIDWORKS 2025 add-in for batch export of drawings and models</p>
       </div>
-      <a href="https://github.com/jaegeunyoon/jkexper-viewer" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/jaegeunyoon/JKeXper-Solidworks-Addin-Release/releases" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <div class="app">
+      <div>
+        <h3>JKeXper Viewer</h3>
+        <p>Free 3D CAD viewer</p>
+      </div>
+      <a href="https://github.com/jaegeunyoon/jkexper-viewer/releases" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
     <div class="app">
       <div>
         <h3>JKeXper Unit Converter</h3>
         <p>Engineering unit converter — mechanical, fluid, thermal</p>
       </div>
-      <a href="https://github.com/jaegeunyoon/jkexper-unit-converter" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-    <div class="app">
-      <div>
-        <h3>JKeXper Converter</h3>
-        <p>DXF → SVG vector conversion</p>
-      </div>
-      <a href="https://jackyengineer.tistory.com/pages/JkeXper-Converter" target="_blank" rel="noopener">Blog ↗</a>
+      <a href="https://github.com/jaegeunyoon/jkexper-unit-converter/releases" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
     <div class="app">
       <div>
         <h3>JKeXper Function Grapher</h3>
         <p>Interactive 2D/3D function plotter</p>
       </div>
-      <a href="https://jackyengineer.tistory.com/pages/JkeXper-Function-Grapher" target="_blank" rel="noopener">Blog ↗</a>
+      <span class="soon">Coming soon</span>
+    </div>
+    <div class="app">
+      <div>
+        <h3>JKeXper Converter</h3>
+        <p>DXF → SVG vector conversion</p>
+      </div>
+      <span class="soon">Coming soon</span>
     </div>
     <div class="app">
       <div>
         <h3>JKeXper TuneFinder</h3>
         <p>Finds songs from partial lyrics or titles, with streaming links</p>
       </div>
-      <a href="https://jackyengineer.tistory.com/pages/JkeXper-TuneFinder" target="_blank" rel="noopener">Blog ↗</a>
+      <span class="soon">Coming soon</span>
     </div>
   </section>
 
